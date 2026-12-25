@@ -89,3 +89,12 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Narasi: hook ketukan, angka 1000ft/5 anak/560km/hari 6/9/206 jam, kalimat pendek, pertanyaan anak jadi ide, tokoh terkenal twist, hambatan selang, pengorbanan penyelam, payoff langit, ending kembali kerja.
 - Bangunan/mesin: menara kayu rangka segitiga, lift sangkar, pipa, pompa roda, kereta uap, gurun merah, semua bentuk jelas datar.
 - Crowd/NPC: ciri style sama, beda janggut/rambut/topi/badan, pakaian seragam warna sama variasi wajah.
+
+## Sampel 12 — kepala sekolah, semua elemen
+- Anatomi: kepala kotak lebar, rambut cepak arsir belah tengah, alis tebal lurus, kacamata bulat, mata kecil kelopak berat, hidung oranye, kumis tebal, janggut bintik, dagu lebar, telinga kecil menempel, leher menyatu bahu trapesium raksasa, lengan bawah raksasa berbulu, tangan besar jari tebal, kaki celana longgar sepatu coklat. Remaja kurus leher panjang rambut hitam menutup mata, mata besar lelah. Anak NPC bulat/kotak beda rambut/baju. Polisi bulat besar kepala kecil kumis abu.
+- Style: arsir garis di baju/rambut/kulit, bintik oranye pipi, grain, biru koridor vs oranye jendela kelas, bayangan jendela segitiga di dinding/lantai, spotlight panggung debu, laut senja oranye biru, bawah air hijau sinar matahari.
+- Kamera: tracking mundur depan tokoh jalan koridor NPC blur lewat, high angle crowd lari berlawanan, over-shoulder pintu kelas, push-in wajah, low angle tangan terangkat, side profile dua tokoh berhadapan, foreground tangan blur, frame jendela bata, insert jam, top-down tali pinggang, underwater frontal, aerial ombak, wide pantai, spotlight stage, extreme close-up medali lalu tilt wajah.
+- Panning/tilt: pan ngikutin anak keluar pintu, tilt jam ke tokoh duduk, pan wajah ke tangan, tracking samping jalan, tilt medali ke wajah, pan crowd pelukan.
+- Transisi: arah lari berlawanan hook, pintu jembatan lokasi, dialog tawar sandera, jam waktu 40 menit, permintaan absurd, polisi merangkak reveal, pelukan payoff, flashback 28 tahun, ombak jembatan, tali penyelamatan, medali dua kali twist, nama di akhir.
+- Narasi: kalimat pendek, angka 16 tahun/15 anak/40 menit/28 tahun/enam orang, dialog langsung, pengulangan permintaan, ironi medali dua kali.
+- Bangunan: koridor loker biru lantai kotak, kelas jendela besar papan hijau meja, bata merah, pantai batu tebing, panggung tirai biru.
