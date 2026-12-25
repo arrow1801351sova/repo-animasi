@@ -1,0 +1,18 @@
+# Penghulu ketinggalan kereta
+Narasi pendek, shot 2 detik, POV beda-beda, style Pink Sunset Cel, jas teal, peci hitam, buku nikah hijau.
+1. Akad jam tujuh. Penghulu masih di KUA. (frontal, push-in)
+2. Kereta terakhir jam enam lewat lima. (insert jam, tilt ke wajah)
+3. Dia lari. (tracking samping stasiun, NPC blur)
+4. Kereta pergi. (POV kereta menjauh, tangan besar foreground)
+5. Tamu sudah menunggu. (wide gedung, NPC ciri style kita)
+6. Wali menelepon. Mana penghulu? (close-up wali bulat, insert HP)
+7. Dia lari tiga kilometer. (wide jalan senja, pan ngikutin)
+8. Map buku nikah hampir jatuh. (top-down tangan pegang map)
+9. Pengantin pria gemetar. (close-up wajah)
+10. Dia sampai. Napas habis. (low angle pintu gedung, siluet)
+11. Semua menoleh. (pan crowd)
+12. Dia duduk. Ijab kabul dimulai. (frontal meja akad)
+13. Sah. (top-down jabat tangan)
+14. Semua tertawa lega. (wide crowd)
+15. Pulang, kereta terakhir lewat lagi. (stasiun malam, kereta lewat)
+16. Dia tidur di masjid. Pura-pura iktikaf. (wide masjid malam, lampu oranye)
