@@ -45,3 +45,5 @@ Hanya dari file sampel yang Icas kasih, bukan dari browser.
 - Kamera: high angle wide aula, push-in wajah, insert kertas di tangan, over-shoulder, foreground blur koin/kepala, frame dalam frame pintu, wide lorong simetris, close-up ekspresi berubah.
 - Narasi/skenario: hook menolak raja, kertas kecil ke orang miskin, status kaya, manipulasi pelan, jatuh cinta, lamaran, dibatalkan, penjara, pengorbanan 10 tahun, pengkhianatan, pintu tidak dibuka, ending ironis.
 - Penuaan karakter: rambut memutih, keriput, badan membungkuk, pakaian sama dikenali.
+
+Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goyang, tipe badan beda, jas warna-warni, bukan NPC generik realistis.
