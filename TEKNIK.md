@@ -38,3 +38,10 @@ Torso trapesium bahu lebar pinggang sempit, leher tebal, kepala kotak, lengan te
 
 ## Sumber belajar
 Hanya dari file sampel yang Icas kasih, bukan dari browser.
+
+## Sampel 6 — istana
+- Bangunan detail tapi datar: lantai kotak catur perspektif, jendela tinggi cahaya masuk miring, bayangan jendela di lantai, chandelier, tirai biru, singgasana merah-emas. NPC istana beda tipe badan/wajah/rambut, foreground emas blur.
+- Pencahayaan: sinar matahari miring dari jendela, debu di cahaya, biru ruangan vs oranye lantai, lilin malam.
+- Kamera: high angle wide aula, push-in wajah, insert kertas di tangan, over-shoulder, foreground blur koin/kepala, frame dalam frame pintu, wide lorong simetris, close-up ekspresi berubah.
+- Narasi/skenario: hook menolak raja, kertas kecil ke orang miskin, status kaya, manipulasi pelan, jatuh cinta, lamaran, dibatalkan, penjara, pengorbanan 10 tahun, pengkhianatan, pintu tidak dibuka, ending ironis.
+- Penuaan karakter: rambut memutih, keriput, badan membungkuk, pakaian sama dikenali.
