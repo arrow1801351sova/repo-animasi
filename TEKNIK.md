@@ -35,3 +35,6 @@ Grainy flat cel, kulit pink berbintik/freckles, garis gelap goyang tidak rapi, s
 
 ## Proporsi pas (disetujui Icas 2026-12-25)
 Torso trapesium bahu lebar pinggang sempit, leher tebal, kepala kotak, lengan tebal. Berlebihan gorila salah, kaku tegak salah. Contoh: sampel/latihan-proporsi-pas.webp
+
+## Sumber belajar
+Hanya dari file sampel yang Icas kasih, bukan dari browser.
