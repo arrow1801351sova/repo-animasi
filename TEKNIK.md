@@ -78,3 +78,14 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Transisi: benda sama jembatan, cut langit-harapan ke wajah, cut malam, montage hari/angka, reveal SOS aerial, penyelamat datang dari belakang kamera.
 - Narasi: daftar kekurangan pendek, angka suhu/hari/berat, dialog pura-pura makan, harapan palsu pesawat, alasan hidup ibu, pengorbanan pergi, twist SOS, ending selamat harga tubuh.
 - Logo Zelva di baju/tube punya aslinya, jangan pakai; benda kita polos/logo kita.
+
+## Sampel 11 — tambang banjir, semua elemen
+- Anatomi: kepala persegi panjang, rambut keriting blok, hidung segitiga oranye panjang, kumis tebal, janggut bintik, telinga besar, leher panjang kurus untuk tokoh utama; bos kepala kotak dagu janggut penuh telinga raksasa kacamata bulat; anak wajah bulat mata biru besar bintik; penyelam badan bulat besar helm oranye wajah bulat pipi merah; penambang NPC badan trapesium lengan raksasa janggut blok.
+- Style: grain bintik, garis arsir rambut/kayu/air, warna datar, merah tanah vs biru langit/air, gelap bawah tanah vs terang permukaan.
+- Kamera: hook close-up tangan mengetuk, zoom out vertikal reveal kedalaman, tilt naik menara tambang, pan NPC, push-in wajah bos, wide badai, zoom out tokoh kecil di gelembung udara, pan meja anak-anak ke pintu kosong, low angle palu, underwater tracking pipa, POV penyelam, aerial tambang, tracking kereta, tilt turun lubang, close-up helm, wajah di permukaan air.
+- Panning/tilt: pan mengikuti benda bergerak, tilt vertikal untuk kedalaman/ketinggian, pan reveal ruangan, tracking samping tokoh jalan, push-in emosi, zoom out skala masalah.
+- Transisi: suara ketukan jembatan atas-bawah, cut anak alasan hidup, cut hari berikutnya, match palu-ketukan, ide anak smash cut wajah bos, benda selang jembatan jarak, kereta montage, hari keenam/kesembilan teks, penyelam tanpa baju twist visual, tali jembatan keluar, cahaya langit payoff, ending balik tambang ironis.
+- Pencahayaan: bawah tanah biru gelap lilin oranye, permukaan merah terang, badai abu, sinar jendela miring meja, lampu tambang cone, bawah air hijau sinar dari atas, matahari halo wajah akhir.
+- Narasi: hook ketukan, angka 1000ft/5 anak/560km/hari 6/9/206 jam, kalimat pendek, pertanyaan anak jadi ide, tokoh terkenal twist, hambatan selang, pengorbanan penyelam, payoff langit, ending kembali kerja.
+- Bangunan/mesin: menara kayu rangka segitiga, lift sangkar, pipa, pompa roda, kereta uap, gurun merah, semua bentuk jelas datar.
+- Crowd/NPC: ciri style sama, beda janggut/rambut/topi/badan, pakaian seragam warna sama variasi wajah.
