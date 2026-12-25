@@ -1,0 +1,25 @@
+# Teknik Pink Sunset Cel — dari sampel 1-4
+
+## Style
+Grainy flat cel, kulit pink berbintik/freckles, garis gelap goyang tidak rapi, senja pink-oranye, bayangan biru-ungu/teal, background datar simpel banyak bidang kosong. Badan geometris kotak/bulat banget, torso besar kepala kecil, tangan besar, kaki kecil, tipe badan beda tiap karakter (kurus, berotot, gemuk, tinggi, pendek). Wajah karikatur, tulang wajah tidak realistis. Karakter baru, jangan pakai logo Z/Zelva punya aslinya. Perempuan hijab menutup dada lengan panjang longgar rok panjang; laki-laki celana panjang longgar.
+
+## Kamera
+- Vertikal 9:16, subjek tengah, kepala sepertiga atas, caption sepertiga bawah (di editing).
+- Pola muter tiap 1,8-2,5 detik hard cut: frontal medium -> close-up benda/tangan -> wide/high-angle lokasi -> close-up wajah reaksi -> ulang.
+- Sisipan top-down 90 derajat (tangan ijab, dapur, perahu, kubur), extreme close-up mata/wajah, over-shoulder, low angle benda besar di foreground.
+- Close-up background blur (depth of field), rim light oranye di tepi wajah/rambut.
+- Wide establishing dulu baru detail, atau detail dulu baru wide reveal.
+
+## Panning & gerakan kamera di dalam shot
+- Kamera hampir tidak diam total: slow push-in pelan ke wajah, pan kiri/kanan ngikutin tangan/benda/kerumunan, tilt turun dari wajah ke benda atau naik reveal lokasi.
+- Pan reveal: mulai dari benda/foreground gelap, geser membuka karakter/lokasi.
+- Tracking samping ngikutin karakter jalan/lari, background bergerak berlawanan.
+- Parallax: foreground blur bergerak lebih cepat dari background saat pan, bikin kedalaman.
+- Gerak karakter terbatas (kepala, mulut, tangan, goyang badan), kamera yang bikin hidup. Tidak ada handheld goyang, tidak ada drone muter.
+
+## Transisi antar shot
+- Hard cut dominan, potong di tengah aksi/gerakan (match on action): tangan naik -> close-up tangan, mata melirik -> benda yang dilihat.
+- Cut ke reaksi wajah setelah kejadian, cut ke benda penyebab, cut wide akibatnya.
+- Jembatan benda sama antar shot, arah gerak konsisten kiri-ke-kanan.
+- Fade/dissolve jarang, hanya ganti waktu malam/pagi. Smash cut ke extreme close-up untuk kaget.
+- Logika tempat wajib: gantungan segitiga hanya di dalam KRL bukan peron, benda ada dari frame pertama atau masuk kontinu, tidak muncul tiba-tiba.
