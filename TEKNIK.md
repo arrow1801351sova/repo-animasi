@@ -125,3 +125,5 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 
 ## Sampel 16 — tentara termuda
 Hook close-up menangis zoom out reveal bunker terbakar, POV dari bawah lubang tangan besar foreground, flashback desa, frame jendela, montage sembunyi pohon siang-malam, penyelamat kontras badan, dialog keluarga, seragam kecil payoff, montage tugas, tiga kali hampir mati struktur, ledakan foreground blur, shin straps glow jadi penyebab, balik hook gali, medali, group portrait sinar pohon ending.
+
+Workflow: gambar diam kurang bagus, animasi karakter lebih dapat. Skrip dulu, lalu video langsung. Episode 20-30 detik, narasi+obrolan, detail akad jangan ngaco: wali menikahkan, pengantin menerima, penghulu memandu.
