@@ -69,3 +69,12 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Pencahayaan: senja oranye vs biru, sinar jendela aula miring, bayangan tirai bergaris di wajah/dinding, lampu gantung, siluet kereta.
 - Narasi: kalimat sangat pendek, pengulangan, angka konkret, twist anak menunggu, ironi uang tidak kembali jadi misi hidup, ending penjara tidak keluar.
 - Jangan pakai logo/nama Zelva di baju, karakter baru.
+
+## Sampel 9-10 — salju/bertahan hidup
+- Hook benda kecil absurd jadi makanan, close-up wajah push-in, benda ke kamera foreground fokus wajah blur, zoom out reveal lokasi bencana, teks tempat-tahun, aerial sangat jauh tokoh kecil, insert luka/kaleng/tube, top-down benda hitungan.
+- Pencahayaan salju biru vs matahari oranye, bayangan panjang, api oranye di salju, malam biru wajah ungu, rim light rambut, napas beruap.
+- Badan kontras: wanita kecil wajah bulat pipi pink mata besar bulu mata, pria besar trapesium kepala kotak kumis tebal alis tebal telinga besar. Penuaan/kelelahan: mata cekung, pipi tirus, garis wajah bertambah.
+- Kamera: aerial top-down pesawat kecil, tilt langit pesawat lewat, foreground api/kaleng/tube blur, over-shoulder penyelamat, frame jendela ibu, extreme close-up mata dengan bayangan orang, wide simetris dua ranjang.
+- Transisi: benda sama jembatan, cut langit-harapan ke wajah, cut malam, montage hari/angka, reveal SOS aerial, penyelamat datang dari belakang kamera.
+- Narasi: daftar kekurangan pendek, angka suhu/hari/berat, dialog pura-pura makan, harapan palsu pesawat, alasan hidup ibu, pengorbanan pergi, twist SOS, ending selamat harga tubuh.
+- Logo Zelva di baju/tube punya aslinya, jangan pakai; benda kita polos/logo kita.
