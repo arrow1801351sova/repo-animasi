@@ -10,11 +10,12 @@ Disetujui Icas 2026-12-25: "aha beneran persis, upload ke github ya"
 - Yang tidak bisa ditiru: detail akadnya (ijab kabul, wali, mahar, saksi, buku nikah), bukan kostumnya.
 - Perempuan wajib hijab menutup dada, lengan panjang longgar, rok panjang longgar sampai mata kaki.
 
-## Style gambar (terkunci, dari referensi Zelva Shorts)
-- Painterly 2D animated film still, soft cel shading, BUKAN flat vector, BUKAN stiker, BUKAN anime, BUKAN lukisan realistis.
-- Palet senja pink-oranye, bayangan teal-biru, outline tipis gelap.
-- Background kayu sederhana, bentuk simpel, detail secukupnya.
-- Wajah kartun semi-realistis, proporsi normal, ekspresi lebay ditahan.
+## Style gambar (terkunci, dari referensi Zelva Shorts, koreksi Icas 2026-12-25)
+- Simpel flat-ish 2D, soft cel shading, bentuk besar sederhana, detail minimal. BUKAN flat vector stiker, BUKAN anime detail, BUKAN painterly oil realistis.
+- Palet pink-oranye, langit/bayangan biru-teal, outline tipis biru gelap.
+- Background kayu pink sederhana, banyak bidang kosong, sedikit bentuk.
+- Wajah kartun semi-realistis karikatur, postur badan simpel, tangan besar sederhana, lengan bisa sangat besar saat terangkat, ekspresi lebay mulut terbuka.
+- Contoh terkunci: sampel/09-angkat-buku-nikah.webp dan karakter/penghulu/referensi-penghulu-style.webp. Kereta harus KRL: bangku panjang, gantungan segitiga, pintu geser.
 - Clean tanpa teks, caption, logo, watermark. Caption ditambah di editing.
 
 ## Style kamera / POV
