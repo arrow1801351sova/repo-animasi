@@ -47,3 +47,15 @@ Hanya dari file sampel yang Icas kasih, bukan dari browser.
 - Penuaan karakter: rambut memutih, keriput, badan membungkuk, pakaian sama dikenali.
 
 Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goyang, tipe badan beda, jas warna-warni, bukan NPC generik realistis.
+
+## Anatomi karakter (dari file Icas)
+- Muka: bidang besar datar, kulit pink bintik, pipi lebar, garis senyum/kerut tipis, ekspresi mulut besar terbuka atau tertutup rapat miring.
+- Mata: kecil relatif wajah, kelopak berat setengah tertutup saat lelah/sombong, membelalak bulat saat kaget, alis tebal miring, kantung mata garis.
+- Hidung: panjang segitiga, ujung bulat, bayangan satu sisi.
+- Dagu/rahang: kotak lebar atau bulat besar, dagu menonjol, garis rahang tegas, leher tebal pendek menyatu bahu.
+- Kepala: kotak/persegi panjang atau bulat, dahi lebar, rambut blok sederhana, peci/topi duduk di atas kepala.
+- Telinga: besar menonjol keluar, bentuk C sederhana, sejajar mata-hidung.
+- Tangan: besar, jari tebal pendek, telapak lebar, lengan tebal trapesium, tangan foreground lebih besar karena perspektif.
+- Badan: trapesium bahu lebar pinggang sempit, atau bulat bola, atau kotak; perut menonjol untuk gemuk; bungkuk/miring dinamis, tidak kaku.
+- Kaki: pendek kecil relatif badan, celana longgar sampai mata kaki, sepatu besar sederhana, langkah lebar.
+- NPC/crowd sama anatominya, beda tipe badan, wajah, rambut, warna jas/baju.
