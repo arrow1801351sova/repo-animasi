@@ -11,3 +11,18 @@ Shorts vertikal, sekitar 30 detik, 10 shot, narasi pendek, hard cut, style Pink 
 9. Sah! Wide crowd lega.
 10. Pulang ketinggalan lagi. Tidur masjid, pura-pura iktikaf. Wide malam.
 Judul: Penghulu Ketinggalan Kereta, Lari Demi Akad
+
+## Narasi dan obrolan
+1. NARATOR: Akad jam tujuh malam.
+2. PENGHULU: Keretaku!
+3. NARATOR: Kereta terakhir pergi tanpanya.
+4. WALI (telepon): Pak penghulu di mana?
+5. PENGHULU (lari, napas): Di jalan, Pak. Di jalan!
+6. PENGANTIN PRIA (gemetar): Sah kan nanti, Pak?
+7. NARATOR: Dia lari tiga kilometer.
+8. PENGHULU (sampai): Maaf, saya telat.
+9. WALI: Yang penting sah, Pak.
+10. PENGHULU: Saya terima nikahnya...
+11. SEMUA: Sah!
+12. NARATOR: Pulang, dia ketinggalan kereta lagi.
+13. PENGHULU (di masjid): Iktikaf dulu.
