@@ -98,3 +98,9 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Transisi: arah lari berlawanan hook, pintu jembatan lokasi, dialog tawar sandera, jam waktu 40 menit, permintaan absurd, polisi merangkak reveal, pelukan payoff, flashback 28 tahun, ombak jembatan, tali penyelamatan, medali dua kali twist, nama di akhir.
 - Narasi: kalimat pendek, angka 16 tahun/15 anak/40 menit/28 tahun/enam orang, dialog langsung, pengulangan permintaan, ironi medali dua kali.
 - Bangunan: koridor loker biru lantai kotak, kelas jendela besar papan hijau meja, bata merah, pantai batu tebing, panggung tirai biru.
+
+## Sampel 13 — bayi gunung
+- Anatomi bayi: kepala bulat besar, rambut keriting blok, pipi merah bintik, mata besar coklat bulu mata, hidung kecil, mulut kecil terbuka, badan bulat kecil tangan kaki pendek, baju arsir. Pria besar kepala kotak janggut kumis, wanita wajah panjang hidung panjang, orang tua keriput mata sipit rambut putih, anjing bulat mata besar.
+- Pakaian: arsir garis kain, warna tanah coklat/olive/abu, syal, jaket tambal, sepatu coklat, selimut motif sederhana. Pakaian kita warna-warni jas, perempuan hijab sempurna.
+- Feeling: hangat keluarga walau miskin, senja oranye pink, api dapur, kabut gunung biru, close-up wajah emosi, tangan besar memegang bayi kecil, crowd keluarga beda umur.
+- Kamera: close-up bayi, top-down keranjang, wide gunung kabut, insert tangan bayi, tracking jalan desa, pan keluarga, push-in wajah ibu, foreground api blur.
