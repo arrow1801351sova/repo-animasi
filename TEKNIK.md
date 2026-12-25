@@ -122,3 +122,6 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Transisi: pisau hook, lepuh jembatan waktu, botol mati ide, rantai lengan pengulangan, barisan memendek waktu, daratan payoff, perban terakhir, rantai kota montage, kapal Asia, anak kecil angkat gulungan ending.
 - Pencahayaan: senja pink kapal, biru bawah dek lampu oranye cone, kabut desa biru lampu pintu, botol glow merah, matahari halo, plaza kuning palem pink, laut berkilau sinar miring.
 - Narasi: kalimat pendek, angka 3 tahun/10 hari/21/22/70 hari/26, dialog jangan sentuh/gatal, pengulangan rantai, ibu pengganti emosi, ending anak yatim.
+
+## Sampel 16 — tentara termuda
+Hook close-up menangis zoom out reveal bunker terbakar, POV dari bawah lubang tangan besar foreground, flashback desa, frame jendela, montage sembunyi pohon siang-malam, penyelamat kontras badan, dialog keluarga, seragam kecil payoff, montage tugas, tiga kali hampir mati struktur, ledakan foreground blur, shin straps glow jadi penyebab, balik hook gali, medali, group portrait sinar pohon ending.
