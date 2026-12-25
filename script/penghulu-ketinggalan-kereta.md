@@ -22,7 +22,8 @@ Judul: Penghulu Ketinggalan Kereta, Lari Demi Akad
 7. NARATOR: Dia lari tiga kilometer.
 8. PENGHULU (sampai): Maaf, saya telat.
 9. WALI: Yang penting sah, Pak.
-10. PENGHULU: Saya terima nikahnya...
-11. SEMUA: Sah!
-12. NARATOR: Pulang, dia ketinggalan kereta lagi.
-13. PENGHULU (di masjid): Iktikaf dulu.
+10. WALI: Saya nikahkan kamu dengan anak saya.
+11. PENGANTIN PRIA: Saya terima nikahnya.
+12. SEMUA: Sah!
+13. NARATOR: Pulang, dia ketinggalan kereta lagi.
+14. PENGHULU (di masjid): Iktikaf dulu.
