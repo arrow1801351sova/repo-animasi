@@ -32,3 +32,6 @@ Grainy flat cel, kulit pink berbintik/freckles, garis gelap goyang tidak rapi, s
 - Kamera: POV orang pertama benda diarahkan ke penonton, low angle lantai, high angle orang tergeletak, foreground blur bahu/kepala, frame dalam frame pintu/jendela/layar.
 - Skenario: hook bahaya langsung, tokoh lolos, pelaku belum selesai, korban kedua datang lebih awal, kebohongan terbongkar foto, polisi, twist pelaku meniru film, ending ironis di penjara.
 - Narasi: kalimat pendek tiap 1-2 detik, tiap kalimat satu shot, kata kunci di akhir kalimat jadi cut berikutnya, pengulangan struktur dengan variasi, detail kecil (foto HP) jadi penyelamat cerita, caption kuning bawah tengah.
+
+## Proporsi pas (disetujui Icas 2026-12-25)
+Torso trapesium bahu lebar pinggang sempit, leher tebal, kepala kotak, lengan tebal. Berlebihan gorila salah, kaku tegak salah. Contoh: sampel/latihan-proporsi-pas.webp
