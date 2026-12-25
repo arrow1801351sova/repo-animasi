@@ -113,3 +113,12 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Transisi: hitungan enam target struktur, dua down empat to go, tiga down, lima down satu left, flashback alasan, montage tahun, benda pistol jembatan umur, saloon jembatan duel akhir, maskot payoff modern.
 - Pencahayaan: senja oranye pink, biru malam teras, sinar miring kabin, lampu gantung cone meja poker, matahari halo gurun, chandelier saloon asap, lampu stadion biru.
 - Narasi: kalimat pendek hitungan, dialog kutukan, angka umur 8/15, pengulangan too slow, twist target sudah mati, ending maskot jutaan orang tidak tahu.
+
+## Sampel 15 — kapal vaksin anak
+- Anatomi: dokter kepala kotak lebar rambut abu gelombang, pipi bintik oranye, mata coklat alis kerut, hidung oranye, badan kotak jas biru kancing emas. Ibu wajah panjang segitiga mata besar alis tebal kepang hitam kerudung putih. Anak kepala bulat rambut blok telinga besar pipi merah mata biru besar. Anak kepala silinder tinggi leher panjang telinga raksasa. Pelaut bulat besar janggut abu lengan berbulu tato tali. Crowd anak beda rambut/warna kulit/baju, NPC dewasa beda badan.
+- Pakaian arsir: jas biru dasi putih, syal kuning, kemeja krem celana coklat, perban lengan, garis-garis pelaut, baju lokal kotak warna.
+- Kamera: extreme close-up pisau/lengan/lepuh, zoom out kapal aerial, tilt dek ke bawah dek, pan barisan anak, push-in wajah dokter berubah ide, insert botol, over-shoulder anak, side profile lengan, wide barisan senja, aerial kapal teks angka, foreground layar blur, frame lampu gantung keluarga, pan barisan memendek, tilt hatch cahaya ke tiang, POV pelaut menunjuk daratan blur fokus pindah, close-up perban dibuka, crowd sorak, tracking anak jalan plaza, pan crowd dunia, zoom out foto keluarga besar.
+- Panning/tilt: pan barisan, tilt wajah ke benda, tracking samping plaza, aerial pan laut, rack focus foreground ke daratan, push-in emosi, zoom out skala.
+- Transisi: pisau hook, lepuh jembatan waktu, botol mati ide, rantai lengan pengulangan, barisan memendek waktu, daratan payoff, perban terakhir, rantai kota montage, kapal Asia, anak kecil angkat gulungan ending.
+- Pencahayaan: senja pink kapal, biru bawah dek lampu oranye cone, kabut desa biru lampu pintu, botol glow merah, matahari halo, plaza kuning palem pink, laut berkilau sinar miring.
+- Narasi: kalimat pendek, angka 3 tahun/10 hari/21/22/70 hari/26, dialog jangan sentuh/gatal, pengulangan rantai, ibu pengganti emosi, ending anak yatim.
