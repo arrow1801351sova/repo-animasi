@@ -23,3 +23,12 @@ Grainy flat cel, kulit pink berbintik/freckles, garis gelap goyang tidak rapi, s
 - Jembatan benda sama antar shot, arah gerak konsisten kiri-ke-kanan.
 - Fade/dissolve jarang, hanya ganti waktu malam/pagi. Smash cut ke extreme close-up untuk kaget.
 - Logika tempat wajib: gantungan segitiga hanya di dalam KRL bukan peron, benda ada dari frame pertama atau masuk kontinu, tidak muncul tiba-tiba.
+
+## Sampel 5 — garasi malam
+- Pencahayaan: biru malam dominan, satu lampu gantung oranye bikin cone cahaya dan pool di lantai, rim light oranye di tepi badan, wajah pink kena lampu, background biru gelap. Kontras hangat-dingin jadi mood tegang. Layar HP/TV jadi sumber cahaya kedua di wajah.
+- Animasi: ekspresi berubah bertahap dalam shot sama (senyum -> sadar -> takut), rambut/badan squash saat kaget, tangan besar foreground, karakter jalan masuk frame, benda dipegang mendekat kamera.
+- Panning: kamera ngikutin karakter masuk garasi, pan membuka ruangan, push-in pelan ke wajah saat sadar, tilt dari wajah ke benda di tangan, tracking mundur di depan karakter jalan.
+- Transisi: match on action, cut ke POV benda menghadap kamera, insert HP, over-shoulder lihat TV, smash cut extreme close-up wajah, cut wide reveal lokasi, jembatan foto di HP ke lokasi asli.
+- Kamera: POV orang pertama benda diarahkan ke penonton, low angle lantai, high angle orang tergeletak, foreground blur bahu/kepala, frame dalam frame pintu/jendela/layar.
+- Skenario: hook bahaya langsung, tokoh lolos, pelaku belum selesai, korban kedua datang lebih awal, kebohongan terbongkar foto, polisi, twist pelaku meniru film, ending ironis di penjara.
+- Narasi: kalimat pendek tiap 1-2 detik, tiap kalimat satu shot, kata kunci di akhir kalimat jadi cut berikutnya, pengulangan struktur dengan variasi, detail kecil (foto HP) jadi penyelamat cerita, caption kuning bawah tengah.
