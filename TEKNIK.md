@@ -59,3 +59,13 @@ Crowd/NPC wajib ciri style kita: badan kotak/bulat, kulit pink bintik, garis goy
 - Badan: trapesium bahu lebar pinggang sempit, atau bulat bola, atau kotak; perut menonjol untuk gemuk; bungkuk/miring dinamis, tidak kaku.
 - Kaki: pendek kecil relatif badan, celana longgar sampai mata kaki, sepatu besar sederhana, langkah lebar.
 - NPC/crowd sama anatominya, beda tipe badan, wajah, rambut, warna jas/baju.
+
+## Sampel 8 — kereta/cowboy
+- Hook tengah aksi: lompat jendela kereta, kaca pecah foreground, tangan borgol ke kamera, rambut mengembang, rim light oranye. Lalu flashback dua tahun sebelumnya, ending balik hook.
+- Dua tipe badan kontras: pendek lebar trapesium vs tinggi kurus panjang leher panjang hidung panjang rambut awan kumis melingkar. NPC polisi bulat, anak muda normal, crowd cafe beda-beda.
+- Kamera: POV tangan/benda ke penonton, over-shoulder, top-down kerumunan lantai kotak, wide kereta padang, insert jabat tangan/karung uang/borgol, montage lokasi sama pose wajah berubah musim, tracking belakang masuk cafe, frame dalam frame jendela/pintu/terali.
+- Panning: pan ngikutin lompat, push-in wajah panik, tilt badan jatuh, pan dinding foto wanted, tracking samping diseret, zoom out reveal penjara.
+- Transisi: match on action lompat, smash cut wajah, cut benda, flashback teks tempat-tahun, montage waktu, jembatan borgol awal-akhir.
+- Pencahayaan: senja oranye vs biru, sinar jendela aula miring, bayangan tirai bergaris di wajah/dinding, lampu gantung, siluet kereta.
+- Narasi: kalimat sangat pendek, pengulangan, angka konkret, twist anak menunggu, ironi uang tidak kembali jadi misi hidup, ending penjara tidak keluar.
+- Jangan pakai logo/nama Zelva di baju, karakter baru.
